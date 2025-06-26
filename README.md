@@ -51,7 +51,7 @@ How to Run:
 
 📧 Email Report
 - If a duplicate or other error is found, a screenshot is taken
-- An email is sent to: smtuhin957@gmail.com
+- An email is sent to: smtuhin656@gmail.com
 - Email subject: Leave Update Error
 - The email contains:
   - Total success count
