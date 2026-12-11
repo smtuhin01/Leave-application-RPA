@@ -1,5 +1,5 @@
-DHL Leave Management Automation (Web + UiPath)
-This project was developed for the DHL RPA Challenge and consists of two main components:
+ Leave Management Automation (Web + UiPath)
+This project was developed for the RPA Challenge and consists of two main components:
 - A web-based leave management system (Node.js + MongoDB)
 - A UiPath automation script that reads Excel data and fills the leave form automatically
 
